@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copa do Mundo 2026</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1d39;
+      color: white;
+    }
+
+    /* MENU */
+    header {
+      background: linear-gradient(90deg, #1e3a8a, #2563eb);
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #93c5fd;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: #12264a;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #60a5fa;
+      border-left: 5px solid #60a5fa;
+      padding-left: 10px;
+    }
+
+    .card {
+      background: #12264a;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    button {
+      margin: 5px;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #2563eb;
+      color: white;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 12px;
+      color: #94a3b8;
+      background: #081225;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#sedes">Sedes</a>
+    <a href="#formato">Formato</a>
+    <a href="#selecoes">Seleções</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🌎 Copa do Mundo 2026</h1>
+  <p>A maior Copa da história com 48 seleções</p>
+</div>
+
+<div class="container">
+
+<!-- SOBRE -->
+<section id="sobre">
+  <h2>📌 Sobre o torneio</h2>
+  <div class="card">
+    A <strong>FIFA World Cup 2026</strong> será realizada nos Estados Unidos, Canadá e México.
+    Pela primeira vez, contará com 48 seleções participantes.
+  </div>
+</section>
+
+<!-- SEDES -->
+<section id="sedes">
+  <h2>🌍 Países-sede</h2>
+  <div class="grid">
+    <div class="card">🇺🇸 Estados Unidos</div>
+    <div class="card">🇨🇦 Canadá</div>
+    <div class="card">🇲🇽 México</div>
+  </div>
+</section>
+
+<!-- FORMATO -->
+<section id="formato">
+  <h2>⚽ Formato da competição</h2>
+  <div class="card">
+    <ul>
+      <li>48 seleções divididas em 12 grupos</li>
+      <li>Fase eliminatória expandida</li>
+      <li>Mais jogos e mais emoção</li>
+      <li>Primeira Copa com 3 países-sede</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SELEÇÕES -->
+<section id="selecoes">
+  <h2>🏆 Seleções participantes</h2>
+
+  <div class="card">
+    <h3>🏠 Sedes</h3>
+    <p>🇺🇸 EUA • 🇨🇦 Canadá • 🇲🇽 México</p>
+  </div>
+
+  <div class="card">
+    <h3>🌎 América do Sul</h3>
+    <p>🇧🇷 Brasil • 🇦🇷 Argentina • 🇺🇾 Uruguai • 🇨🇴 Colômbia • 🇪🇨 Equador • 🇵🇾 Paraguai</p>
+  </div>
+
+  <div class="card">
+    <h3>🌍 Europa</h3>
+    <p>🇫🇷 França • 🇩🇪 Alemanha • 🇪🇸 Espanha • 🇵🇹 Portugal • 🇮🇹 Itália • 🇳🇱 Holanda • 🇬🇧 Inglaterra • 🇧🇪 Bélgica • 🇭🇷 Croácia • 🇨🇭 Suíça • 🇩🇰 Dinamarca • 🇸🇪 Suécia • 🇳🇴 Noruega • 🇹🇷 Turquia</p>
+  </div>
+
+  <div class="card">
+    <h3>🌏 Ásia</h3>
+    <p>🇯🇵 Japão • 🇰🇷 Coreia do Sul • 🇮🇷 Irã • 🇸🇦 Arábia Saudita • 🇶🇦 Catar • 🇦🇺 Austrália</p>
+  </div>
+
+  <div class="card">
+    <h3>🌍 África</h3>
+    <p>🇲🇦 Marrocos • 🇸🇳 Senegal • 🇳🇬 Nigéria • 🇪🇬 Egito • 🇿🇦 África do Sul • 🇨🇮 Costa do Marfim</p>
+  </div>
+
+  <div class="card">
+    <h3>🌊 Oceania</h3>
+    <p>🇳🇿 Nova Zelândia</p>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <h2>🧠 Quiz da Copa do Mundo 2026</h2>
+
+  <div class="card">
+    <p><strong>Quantas seleções participarão da Copa de 2026?</strong></p>
+
+    <button onclick="responder(false)">32 seleções</button>
+    <button onclick="responder(true)">48 seleções</button>
+    <button onclick="responder(false)">64 seleções</button>
+
+    <p id="resultado" style="margin-top:15px; font-weight:bold;"></p>
+  </div>
+</section>
+
+</div>
+
+<footer>
+</footer>
+
+<script>
+  function responder(correto) {
+    const resultado = document.getElementById("resultado");
+
+    if (correto) {
+      resultado.innerHTML = "✅ Correto! A Copa de 2026 terá 48 seleções.";
+      resultado.style.color = "#22c55e";
+    } else {
+      resultado.innerHTML = "❌ Errado! Tente novamente.";
+      resultado.style.color = "#ef4444";
+    }
+  }
+</script>
+
+</body>
+</html>
